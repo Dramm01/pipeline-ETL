@@ -1,0 +1,10 @@
+id_cliente,nome,cidade,idade
+1,João,RJ,25
+2,Maria,,30
+3,Carlos,SP,
+4,Ana,RJ,22
+4,Ana,RJ,22
+5,,MG,40
+6,Pedro,São Paulo,-5
+7,Julia,rj,28
+8,Marcos,Rio de Janeiro,35
